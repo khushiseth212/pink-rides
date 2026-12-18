@@ -1,2 +1,2 @@
 # pink-rides
-women-only taxi booking web app
+women-only taxi booking app
